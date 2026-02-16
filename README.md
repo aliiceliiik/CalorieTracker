@@ -85,23 +85,27 @@ ProgramlamaDilleriProje
 
 ## 🖼️ Ekran Görüntüleri
 
-> Görselleri repoda **images** klasörüne koy.  
-> (Önerilen isimler aşağıdaki gibi)
-
 ### Kullanıcı Seç / Kullanıcı Yönetimi
-![Kullanıcı Yönetimi](images/kullanici-yonetimi.png)
+![Kullanıcı Yönetimi](images/Screenshot_1.png)
 
-### Aktivite Ekle (Kardiyo vb.)
-![Aktivite Ekle](images/aktivite-ekle.png)
+### Dashboard (Grafik ve Özet Paneli)
+![Dashboard](images/Screenshot_2.png)
 
-### Dashboard (Günlük / Haftalık Grafikler)
-![Dashboard](images/dashboard.png)
+### Aktivite Ekle / Kardiyo Girişi
+![Aktivite Ekle](images/Screenshot_3.png)
 
-### Geçmiş Kayıtlar
-![Geçmiş](images/gecmis.png)
+### Kullanıcı Güncelle / Detay
+![Kullanıcı Güncelle](images/Screenshot_4.png)
 
-### Aktivite Listesi / MET Yönetimi
-![Aktivite Türleri](images/aktivite-turleri.png)
+### Geçmiş Aktivite Listesi
+![Geçmiş](images/Screenshot_5.png)
+
+### Aktivite Türü Yönetimi (MET)
+![Aktivite Türleri](images/Screenshot_6.png)
+
+### Ek Yönetim / Ayar Ekranı
+![Ek Ekran](images/Screenshot_7.png)
+
 
 ---
 
